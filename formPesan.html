@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="pesan-container">
+        <div class="title">
+            <h1>Form Pemesanan</h1>
+        </div>
+        <form action="">
+            <div class="row-pesan">
+                <div class="col-pesan col-md-6 mb-3">
+                    <div class="form-input">
+                        <label class="form-label">Nama :</label>
+                        <input type="text">
+                    </div>
+                </div>
+                <div class="col-pesan col-md-6 mb-3">
+                    <div class="form-input">
+                        <label class="form-label">Email :</label>
+                        <input type="email">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="radio-box">
+                    <p>Film yang ingin di pesan : </p>
+                    <label class="radio-opsi">
+                        <input type="radio" name="film">Goat
+                    </label>
+                    <label class="radio-opsi">
+                        <input type="radio" name="film">Sore
+                    </label>
+                    <label class="radio-opsi">
+                        <input type="radio" name="film">Five Night at Freddy's 2
+                    </label>
+                    <label class="radio-opsi">
+                        <input type="radio" name="film">Jumbo
+                    </label>
+                    <label class="radio-opsi">
+                        <input type="radio" name="film">Rangga & Cinta
+                    </label>
+                </div>
+            </div>
+            <div class="row-pesan">
+                <div class="col-pesan col-md-6 mb-3">
+                    <div class="form-input">
+                        <label class="form-label">Jumlah tiket :</label>
+                        <input type="number">
+                    </div>
+                </div>
+                <div class="col-pesan col-md-6 mb-3">
+                    <div class="form-input">
+                        <label class="form-label">Pilih Kursi :</label>
+                        <input type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="radio-box">
+                    <p>Metode pembayaran :</p>
+                    <div class="payment-row">
+                        <label class="payment">
+                            <input type="radio" name="mp"> Cash
+                        </label>
+                        <label class="payment">
+                            <input type="radio" name="mp"> Qris
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class=" btn-pesan"><a href="berhasil.html">Pesan</a></button>
+            <button type="reset" class="btn-ulang">Muat Ulang</button>
+        </form>
+    </div>
+</body>
+
+</html>
